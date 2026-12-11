@@ -1,0 +1,8 @@
+[
+  {"id":"derby", "title":"Derpy Derby", "label":"DIRT TRACK RACING", "tag":"Kick up dust. Take the flag.", "color":"ff7740", "glow":"fc4674", "scene":"res://games/derby/cabinet.tscn", "return_hint":"Hold both buttons or Esc for 2s to return"},
+  {"id":"sprint", "title":"Signal Sprint", "label":"TIMING CHALLENGE", "tag":"Hit the mark. Keep the streak.", "color":"ffce42", "glow":"963de8", "scene":"res://examples/sprint/sprint.tscn", "return_hint":"Button 2 or Esc returns to the menu"},
+  {"id":"snake", "title":"Pixel Python", "label":"ARCADE CLASSIC", "tag":"Eat, grow and dodge your tail.", "color":"41e6a0", "glow":"119994", "web":"snake"},
+  {"id":"frog", "title":"Frog Frenzy", "label":"QUICK REFLEXES", "tag":"Hop to it. Time every leap.", "color":"c1f454", "glow":"32b979", "web":"frog"},
+  {"id":"bunny", "title":"Bunny Blaster", "label":"ARCADE ACTION", "tag":"Quick paws. Big trouble.", "color":"ff91bc", "glow":"ea3885", "web":"bunny"},
+  {"id":"owl", "title":"Owl Outbreak", "label":"NIGHT SHIFT", "tag":"Take on the night.", "color":"b59bff", "glow":"8150eb", "web":"owl"}
+]

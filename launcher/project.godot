@@ -1,0 +1,22 @@
+config_version=5
+
+[application]
+config/name="East Bay Arcade"
+run/main_scene="res://main.tscn"
+run/max_fps=60
+
+[display]
+window/size/viewport_width=1080
+window/size/viewport_height=838
+window/dpi/allow_hidpi=true
+window/size/initial_position_type=0
+window/stretch/mode="disabled"
+
+[rendering]
+renderer/rendering_method="mobile"
+lights_and_shadows/directional_shadow/size=2048
+environment/defaults/default_clear_color=Color(0,0,0,1)
+textures/canvas_textures/default_texture_filter=0
+
+[input_devices]
+buffering/agile_event_flushing=true

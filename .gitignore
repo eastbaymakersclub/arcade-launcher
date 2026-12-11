@@ -1,0 +1,10 @@
+# Godot editor output and optional imported games
+.godot/
+*.import
+launcher/games/derby/
+launcher/games/.derby-*/
+.DS_Store
+*.log
+*.app/
+BrowserProfile/
+.env
